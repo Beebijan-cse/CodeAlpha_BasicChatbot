@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PyBot | Python Chatbot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="logo">✦</div>
+                <h2>PyBot</h2>
+            </div>
+
+            <button class="new-chat" onclick="newChat()">
+                + New Chat
+            </button>
+
+            <div class="sidebar-section">
+                <p>YOUR ASSISTANT</p>
+
+                <div class="assistant-card">
+                    <div class="avatar">🤖</div>
+
+                    <div>
+                        <h4>Python Assistant</h4>
+                        <span>Online</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <p>Powered by Python</p>
+                <span>CodeAlpha Internship Project</span>
+            </div>
+
+        </aside>
+
+        <!-- Main Chat -->
+        <main class="chat-area">
+
+            <!-- Header -->
+            <header class="topbar">
+
+                <div>
+                    <h3>Python Assistant</h3>
+                    <span class="status">● Online and ready to chat</span>
+                </div>
+
+                <button
+                    class="menu-btn"
+                    onclick="newChat()"
+                    aria-label="Start new chat"
+                    title="New Chat">
+                    ↻
+                </button>
+
+            </header>
+
+            <!-- Chat Messages -->
+            <section
+                class="chat-content"
+                id="chatContent"
+                aria-live="polite">
+
+                <div class="welcome" id="welcome">
+
+                    <div class="welcome-icon">🤖</div>
+
+                    <h1>Hello! I'm PyBot.</h1>
+
+                    <p>
+                        Your friendly chatbot. What would you like
+                        to talk about today?
+                    </p>
+
+                    <!-- Suggested Questions -->
+                    <div class="suggestions">
+
+                        <button onclick="sendSuggestion('What is Python?')">
+                            🐍 What is Python?
+                        </button>
+
+                        <button onclick="sendSuggestion('Tell me a joke')">
+                            😂 Tell me a joke
+                        </button>
+
+                        <button onclick="sendSuggestion('What can you do?')">
+                            ✨ What can you do?
+                        </button>
+
+                        <button onclick="sendSuggestion('How are you?')">
+                            👋 How are you?
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Message Input -->
+            <footer class="input-area">
+
+                <div class="input-box">
+
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Message PyBot..."
+                        autocomplete="off"
+                        aria-label="Type your message"
+                    >
+
+                    <button
+                        id="sendBtn"
+                        onclick="sendMessage()"
+                        aria-label="Send message"
+                        title="Send">
+                        ➤
+                    </button>
+
+                </div>
+
+                <p class="disclaimer">
+                    PyBot is a basic rule-based chatbot developed
+                    using Python concepts.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
